@@ -1,9 +1,69 @@
+body {
+  margin: 0;
+  background-color: white;
+}
+
+.welcome,
+.game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 15px;
+}
+
+h1 {
+  font-size: 32px;
+  margin: 0 0 15px;
+}
+
+.game-controls {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  max-width: 480px;
+}
+
+.game-controls p,
+.game-controls button {
+  flex: 1;
+  margin: 0;
+  padding: 5px;
+  border: 1px solid black;
+  background-color: white;
+  font-family: monospace;
+  font-size: 14px;
+}
+
+.game-controls button,
+.welcome button {
+  cursor: pointer;
+}
+
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 430px;
+  margin: 20px auto;
+}
 
 .hole {
   background: url("/hole.png") no-repeat center/contain;
+  width: 100%;
+  aspect-ratio: 1;
+  cursor: pointer;
+  border: none;
 }
 
 .mole {
   background-image: url("/mole.png");
 }
 
+.welcome button {
+  padding: 8px 40px;
+  background-color: white;
+  border: 1px solid black;
+  font-family: monospace;
+}
